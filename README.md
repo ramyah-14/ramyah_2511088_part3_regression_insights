@@ -1,0 +1,1 @@
+Business regression project. Dependent variable: monthly_sales. Simple and multiple linear regression with dummy variables.
